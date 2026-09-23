@@ -1,5 +1,4 @@
 # Custom Type Effectiveness
-* The English version is mostly written by myself(LyquidQrystal), but I used AI to assist. Some of the content is based on Cobblemon Wiki's addon creation page.
 ## What's this?
 This system allows you to add weakness/resitance/immune to a non-Pokemon entity.
 ## Attention
@@ -57,7 +56,6 @@ The basic concepts about the json or datapack will not be introduced here. Check
 Allowing the entity to hit Pokemon with elemental type attack sounds cool, but I need to spend my time on the other important features currently. Hope that I won't forget this system.
 
 # 自定义属性
-* 中文版是我自己（LyquidQrystal）写的，暂时没使用AI辅助，有部分参考Cobblemon Wiki关于addon的内容。
 ## 这是什么？
 这个系统允许你给非宝可梦实体添加弱点/抵抗/免疫。
 ## 注意
