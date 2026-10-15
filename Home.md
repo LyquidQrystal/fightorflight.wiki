@@ -10,7 +10,7 @@ With this mod, We can let the Pokemon use range attack move, make it try to use 
 ## Basic Mechanic
 * Wild Pokemon Aggressiveness
 * Damage Calculation
-* Moves and special effects
+* Moves and Special Effects
 * Available abilities
 ## For Modpack/Datapack creator
 * Custom Type Effectiveness
@@ -28,7 +28,7 @@ With this mod, We can let the Pokemon use range attack move, make it try to use 
 ## 基础机制
 * 野生宝可梦的攻击性
 * 伤害计算
-* 技能和特殊效果
+* 招式和特殊效果
 * 可用的特性
 ## 整合包/数据包制作者相关。
 * 自定义属性
